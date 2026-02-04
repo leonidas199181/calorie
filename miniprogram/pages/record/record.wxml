@@ -1,0 +1,103 @@
+<!--pages/record/record.wxml-->
+<view class="container">
+  <!-- 搜索栏 -->
+  <view class="search-section card">
+    <view class="search-bar">
+      <icon type="search" size="18" color="#999"></icon>
+      <input 
+        class="search-input" 
+        placeholder="搜索食物..." 
+        bindinput="onSearchInput"
+        value="{{searchKeyword}}"
+      />
+    </view>
+  </view>
+
+  <!-- 快捷入口 -->
+  <view class="quick-actions card">
+    <view class="action-item" bindtap="takePhoto">
+      <view class="action-icon camera">📷</view>
+      <text class="action-text">拍照识别</text>
+    </view>
+    <view class="action-item" bindtap="showManualInput">
+      <view class="action-icon manual">✏️</view>
+      <text class="action-text">手动输入</text>
+    </view>
+  </view>
+
+  <!-- 食物分类 -->
+  <view class="category-section">
+    <scroll-view class="category-scroll" scroll-x="true">
+      <view 
+        class="category-item {{currentCategory === item.id ? 'active' : ''}}"
+        wx:for="{{categories}}"
+        wx:key="id"
+        bindtap="selectCategory"
+        data-id="{{item.id}}"
+      >
+        {{item.name}}
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 食物列表 -->
+  <view class="food-list">
+    <view 
+      class="food-item card" 
+      wx:for="{{displayFoods}}"
+      wx:key="id"
+      bindtap="selectFood"
+      data-food="{{item}}"
+    >
+      <image 
+        class="food-image" 
+        src="{{item.imageUrl || '/images/foods/default.png'}}"
+        mode="aspectFill"
+      ></image>
+      <view class="food-info">
+        <text class="food-name">{{item.name}}</text>
+        <text class="food-calorie">{{item.calorie}} kcal/100g</text>
+      </view>
+      <view class="food-add">
+        <text class="add-btn">+</text>
+      </view>
+    </view>
+    
+    <view wx:if="{{displayFoods.length === 0}}" class="empty-state">
+      <text class="empty-text">暂无匹配的食物</text>
+    </view>
+  </view>
+</view>
+
+<!-- 添加食物弹窗 -->
+<view class="modal-mask" wx:if="{{showModal}}" bindtap="hideModal">
+  <view class="modal-content" catchtap="stopPropagation">
+    <view class="modal-header">
+      <text class="modal-title">添加食物</text>
+      <text class="modal-close" bindtap="hideModal">✕</text>
+    </view>
+    <view class="modal-body">
+      <view class="food-preview">
+        <text class="preview-name">{{selectedFood.name}}</text>
+        <text class="preview-calorie">{{selectedFood.calorie}} kcal/100g</text>
+      </view>
+      <view class="input-group">
+        <text class="input-label">份量 (克)</text>
+        <input 
+          class="portion-input" 
+          type="number" 
+          value="{{portion}}"
+          bindinput="onPortionInput"
+          placeholder="100"
+        />
+      </view>
+      <view class="calorie-preview">
+        <text class="preview-label">预计热量</text>
+        <text class="preview-value">{{calculatedCalorie}} kcal</text>
+      </view>
+    </view>
+    <view class="modal-footer">
+      <button class="btn-primary" bindtap="confirmAdd">确认添加</button>
+    </view>
+  </view>
+</view>

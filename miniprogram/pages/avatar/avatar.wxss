@@ -1,0 +1,270 @@
+/* pages/avatar/avatar.wxss */
+
+.container {
+  padding-bottom: 40rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--text-primary);
+  margin-bottom: 24rpx;
+}
+
+/* 当前形象 */
+.current-avatar {
+  padding: 30rpx;
+}
+
+.avatar-preview {
+  display: flex;
+  justify-content: center;
+  padding: 40rpx 0;
+}
+
+.avatar-wrapper {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, #FFE5E5, #FFF0F0);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 30rpx rgba(255, 107, 107, 0.15);
+}
+
+.placeholder-emoji {
+  font-size: 80rpx;
+}
+
+.placeholder-text {
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-top: 12rpx;
+}
+
+.avatar-image {
+  width: 300rpx;
+  height: 300rpx;
+  border-radius: 50%;
+  box-shadow: 0 8rpx 30rpx rgba(255, 107, 107, 0.15);
+}
+
+/* 生成选项 */
+.generate-options {
+  padding: 30rpx;
+}
+
+.option-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20rpx;
+}
+
+.option-item {
+  display: flex;
+  align-items: center;
+  padding: 24rpx;
+  background: #FAFAFA;
+  border-radius: 16rpx;
+}
+
+.option-item:active {
+  background: #F0F0F0;
+}
+
+.option-icon {
+  font-size: 48rpx;
+  margin-right: 20rpx;
+}
+
+.option-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+.option-title {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.option-desc {
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-top: 4rpx;
+}
+
+.option-arrow {
+  font-size: 40rpx;
+  color: var(--text-light);
+}
+
+/* 表情状态预览 */
+.state-preview {
+  padding: 30rpx;
+}
+
+.state-list {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.state-item {
+  width: 18%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 20rpx;
+}
+
+.state-emoji-box {
+  width: 80rpx;
+  height: 80rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.state-emoji {
+  font-size: 40rpx;
+}
+
+.state-name {
+  font-size: 22rpx;
+  color: var(--text-primary);
+  margin-top: 8rpx;
+}
+
+.state-desc {
+  font-size: 18rpx;
+  color: var(--text-light);
+}
+
+/* 加载遮罩 */
+.loading-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.loading-content {
+  background: #FFFFFF;
+  padding: 60rpx 80rpx;
+  border-radius: 24rpx;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.loading-spinner {
+  width: 60rpx;
+  height: 60rpx;
+  border: 4rpx solid #E8E8E8;
+  border-top-color: var(--primary-color);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  to { transform: rotate(360deg); }
+}
+
+.loading-text {
+  font-size: 32rpx;
+  color: var(--text-primary);
+  margin-top: 24rpx;
+}
+
+.loading-hint {
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-top: 8rpx;
+}
+
+/* 清除按钮 */
+.clear-avatar-btn {
+  margin-top: 24rpx;
+  padding: 20rpx;
+  text-align: center;
+  color: #E74C3C;
+  font-size: 28rpx;
+  background: #FEF2F2;
+  border-radius: 12rpx;
+}
+
+.clear-avatar-btn:active {
+  background: #FDE8E8;
+}
+
+/* 预设头像 */
+.preset-avatars {
+  padding: 30rpx;
+}
+
+.preset-hint {
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-bottom: 24rpx;
+}
+
+.preset-group {
+  margin-bottom: 30rpx;
+}
+
+.preset-label {
+  font-size: 26rpx;
+  color: var(--text-secondary);
+  margin-bottom: 16rpx;
+}
+
+.preset-list {
+  display: flex;
+  justify-content: space-between;
+}
+
+.preset-item {
+  width: 110rpx;
+  height: 110rpx;
+  border-radius: 50%;
+  overflow: hidden;
+  border: 4rpx solid transparent;
+  transition: all 0.2s ease;
+}
+
+.preset-item.selected {
+  border-color: var(--primary-color);
+  transform: scale(1.1);
+  box-shadow: 0 4rpx 20rpx rgba(255, 107, 107, 0.3);
+}
+
+.preset-image {
+  width: 100%;
+  height: 100%;
+}
+
+.confirm-preset-btn {
+  margin-top: 24rpx;
+  padding: 24rpx;
+  text-align: center;
+  background: var(--primary-color);
+  color: #FFFFFF;
+  font-size: 30rpx;
+  font-weight: 500;
+  border-radius: 16rpx;
+}
+
+.confirm-preset-btn:active {
+  opacity: 0.9;
+}

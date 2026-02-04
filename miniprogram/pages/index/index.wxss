@@ -1,0 +1,161 @@
+/* pages/index/index.wxss */
+
+.container {
+  padding-bottom: 160rpx;
+}
+
+/* 头像区域 */
+.avatar-area {
+  display: flex;
+  justify-content: center;
+  padding: 30rpx;
+}
+
+/* 热量统计区域 */
+.calorie-stats {
+  padding: 30rpx;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 16rpx 0;
+}
+
+.stat-label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.stat-value {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.stat-value.over {
+  color: var(--danger-color);
+}
+
+.stat-row.highlight .stat-label {
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.stat-row.highlight .stat-value {
+  font-size: 40rpx;
+  color: var(--primary-color);
+}
+
+.stat-divider {
+  height: 1rpx;
+  background: var(--border-color);
+  margin: 8rpx 0;
+}
+
+/* 进度条 */
+.progress-bar-wrapper {
+  display: flex;
+  align-items: center;
+  margin-top: 20rpx;
+}
+
+.progress-bar-bg {
+  flex: 1;
+  height: 16rpx;
+  background: #E8E8E8;
+  border-radius: 8rpx;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: linear-gradient(90deg, var(--secondary-color), var(--primary-color));
+  border-radius: 8rpx;
+  transition: width 0.3s ease;
+}
+
+.progress-percent {
+  margin-left: 16rpx;
+  font-size: 24rpx;
+  color: var(--text-light);
+  min-width: 60rpx;
+}
+
+/* 记录列表 */
+.records-section {
+  padding: 30rpx;
+}
+
+.section-header {
+  margin-bottom: 20rpx;
+}
+
+.section-title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.empty-state {
+  padding: 60rpx 0;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.empty-icon {
+  font-size: 64rpx;
+  margin-bottom: 16rpx;
+}
+
+.empty-text {
+  color: var(--text-secondary);
+  font-size: 30rpx;
+  margin-bottom: 8rpx;
+}
+
+.empty-hint {
+  color: var(--text-light);
+  font-size: 24rpx;
+}
+
+.record-list {
+  max-height: 600rpx;
+}
+
+.record-item-wrapper {
+  margin-bottom: 16rpx;
+}
+
+.record-item-wrapper:last-child {
+  margin-bottom: 0;
+}
+
+/* 快速添加按钮 */
+.quick-add-btn {
+  position: fixed;
+  right: 40rpx;
+  bottom: 200rpx;
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 50%;
+  background: linear-gradient(135deg, var(--primary-color), #FF8E8E);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 30rpx rgba(255, 107, 107, 0.4);
+  z-index: 100;
+}
+
+.quick-add-btn:active {
+  transform: scale(0.95);
+}
+
+.add-icon {
+  font-size: 56rpx;
+  color: #FFFFFF;
+  font-weight: 300;
+}

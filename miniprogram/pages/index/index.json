@@ -1,0 +1,7 @@
+{
+    "usingComponents": {
+        "avatar-display": "/components/avatar-display/avatar-display",
+        "food-card": "/components/food-card/food-card"
+    },
+    "navigationBarTitleText": "热量小精灵"
+}

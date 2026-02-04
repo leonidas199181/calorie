@@ -1,0 +1,85 @@
+<!--pages/profile/profile.wxml-->
+<view class="container">
+  <!-- 用户信息卡片 -->
+  <view class="user-card card">
+    <view class="avatar-wrapper" bindtap="goToAvatar">
+      <image wx:if="{{avatarUrl}}" class="user-avatar" src="{{avatarUrl}}" mode="aspectFill"></image>
+      <view wx:else class="avatar-placeholder">
+        <text class="placeholder-emoji">😊</text>
+      </view>
+      <view class="avatar-edit-badge">✨</view>
+    </view>
+    <view class="user-info">
+      <text class="greeting">{{avatarUrl ? '点击更换形象' : '点击生成卡通形象'}}</text>
+    </view>
+  </view>
+
+  <!-- 每日目标 -->
+  <view class="target-card card">
+    <view class="card-header">
+      <text class="card-title">每日热量上限</text>
+      <text class="edit-btn text-primary" bindtap="editProfile">修改</text>
+    </view>
+    <view class="target-display flex-between">
+      <view class="target-item">
+        <text class="target-value">{{calorieMin}}</text>
+        <text class="target-label">最低</text>
+      </view>
+      <view class="target-divider">~</view>
+      <view class="target-item">
+        <text class="target-value">{{calorieMax}}</text>
+        <text class="target-label">最高</text>
+      </view>
+      <view class="target-unit">kcal</view>
+    </view>
+  </view>
+
+  <!-- 个人信息 -->
+  <view class="info-card card">
+    <view class="card-header">
+      <text class="card-title">个人档案</text>
+    </view>
+    <view class="info-list">
+      <view class="info-item flex-between">
+        <text class="info-label">性别</text>
+        <text class="info-value">{{genderText}}</text>
+      </view>
+      <view class="info-item flex-between">
+        <text class="info-label">年龄</text>
+        <text class="info-value">{{age}} 岁</text>
+      </view>
+      <view class="info-item flex-between">
+        <text class="info-label">身高</text>
+        <text class="info-value">{{height}} cm</text>
+      </view>
+      <view class="info-item flex-between">
+        <text class="info-label">体重</text>
+        <text class="info-value">{{weight}} kg</text>
+      </view>
+      <view class="info-item flex-between">
+        <text class="info-label">活动量</text>
+        <text class="info-value">{{activityText}}</text>
+      </view>
+      <view class="info-item flex-between">
+        <text class="info-label">目标</text>
+        <text class="info-value">{{goalText}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 功能入口 -->
+  <view class="menu-card card">
+    <view class="menu-item flex-between" bindtap="goToAvatar">
+      <text class="menu-label">🎨 我的形象</text>
+      <text class="menu-arrow">›</text>
+    </view>
+    <view class="menu-item flex-between" bindtap="clearData">
+      <text class="menu-label">🗑️ 清除数据</text>
+      <text class="menu-arrow">›</text>
+    </view>
+    <view class="menu-item flex-between" bindtap="showAbout">
+      <text class="menu-label">ℹ️ 关于</text>
+      <text class="menu-arrow">›</text>
+    </view>
+  </view>
+</view>

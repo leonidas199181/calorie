@@ -1,0 +1,66 @@
+<!--pages/index/index.wxml-->
+<view class="container">
+  <!-- 顶部卡通头像区域 -->
+  <view class="avatar-area card">
+    <avatar-display 
+      id="avatarDisplay"
+      state="{{avatarState}}"
+      avatarUrl="{{customAvatarUrl}}"
+      animating="{{isEating}}"
+    ></avatar-display>
+  </view>
+
+  <!-- 热量摄入区域 -->
+  <view class="calorie-stats card">
+    <view class="stat-row">
+      <text class="stat-label">当日目标上限</text>
+      <text class="stat-value">{{calorieMax}} kcal</text>
+    </view>
+    <view class="stat-divider"></view>
+    <view class="stat-row highlight">
+      <text class="stat-label">已摄入总量</text>
+      <text class="stat-value {{totalCalorie > calorieMax ? 'over' : ''}}">{{totalCalorie}} kcal</text>
+    </view>
+    <view class="progress-bar-wrapper">
+      <view class="progress-bar-bg">
+        <view class="progress-bar-fill" style="width: {{Math.min(totalCalorie / calorieMax * 100, 100)}}%;"></view>
+      </view>
+      <text class="progress-percent">{{Math.round(totalCalorie / calorieMax * 100)}}%</text>
+    </view>
+  </view>
+
+  <!-- 今日记录列表 -->
+  <view class="records-section card">
+    <view class="section-header flex-between">
+      <text class="section-title">今日记录</text>
+      <text class="record-count text-light">共 {{records.length}} 条</text>
+    </view>
+    
+    <view wx:if="{{records.length === 0}}" class="empty-state">
+      <view class="empty-icon">🍽️</view>
+      <text class="empty-text">还没有记录</text>
+      <text class="empty-hint">点击下方「记录」添加食物</text>
+    </view>
+    
+    <scroll-view wx:else class="record-list" scroll-y="true">
+      <view class="record-item-wrapper" wx:for="{{records}}" wx:key="id">
+        <food-card 
+          foodId="{{item.id}}"
+          name="{{item.name}}"
+          calorie="{{item.calorie}}"
+          portion="{{item.portion}}"
+          imageUrl="{{item.imageUrl}}"
+          showPlus="{{true}}"
+          showAction="{{true}}"
+          actionIcon="×"
+          bind:action="deleteRecord"
+        ></food-card>
+      </view>
+    </scroll-view>
+  </view>
+
+  <!-- 快速添加按钮 -->
+  <view class="quick-add-btn" bindtap="goToRecord">
+    <text class="add-icon">+</text>
+  </view>
+</view>

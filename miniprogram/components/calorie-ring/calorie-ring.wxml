@@ -1,0 +1,25 @@
+<!--components/calorie-ring/calorie-ring.wxml-->
+<view class="calorie-ring-container">
+  <view class="ring-wrapper">
+    <!-- 背景环 -->
+    <view class="ring-bg"></view>
+    <!-- 进度环 -->
+    <view class="ring-progress" style="--progress: {{progressDeg}}deg; --ring-color: {{ringColor}};"></view>
+    <!-- 中心内容 -->
+    <view class="ring-center">
+      <view class="calorie-value">
+        <text class="value">{{currentCalorie}}</text>
+        <text class="unit">kcal</text>
+      </view>
+      <view class="calorie-percent {{percentClass}}">
+        {{percentage}}%
+      </view>
+    </view>
+  </view>
+  
+  <!-- 目标区间 -->
+  <view class="target-range">
+    <text class="range-label">目标区间</text>
+    <text class="range-value">{{minCalorie}} - {{maxCalorie}} kcal</text>
+  </view>
+</view>

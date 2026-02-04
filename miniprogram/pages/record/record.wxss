@@ -1,0 +1,240 @@
+/* pages/record/record.wxss */
+
+.search-section {
+  padding: 20rpx;
+}
+
+.search-bar {
+  display: flex;
+  align-items: center;
+  background: var(--bg-color);
+  border-radius: 40rpx;
+  padding: 16rpx 24rpx;
+}
+
+.search-input {
+  flex: 1;
+  margin-left: 16rpx;
+  font-size: 28rpx;
+}
+
+/* 快捷入口 */
+.quick-actions {
+  display: flex;
+  justify-content: space-around;
+  padding: 30rpx;
+}
+
+.action-item {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 20rpx 40rpx;
+}
+
+.action-icon {
+  font-size: 48rpx;
+  margin-bottom: 12rpx;
+}
+
+.action-text {
+  font-size: 26rpx;
+  color: var(--text-secondary);
+}
+
+/* 分类滚动 */
+.category-section {
+  margin-bottom: 20rpx;
+}
+
+.category-scroll {
+  white-space: nowrap;
+  padding: 0 30rpx;
+}
+
+.category-item {
+  display: inline-block;
+  padding: 16rpx 32rpx;
+  margin-right: 16rpx;
+  background: var(--card-bg);
+  border-radius: 30rpx;
+  font-size: 26rpx;
+  color: var(--text-secondary);
+}
+
+.category-item.active {
+  background: var(--primary-color);
+  color: #FFFFFF;
+}
+
+/* 食物列表 */
+.food-list {
+  padding: 0 30rpx;
+}
+
+.food-item {
+  display: flex;
+  align-items: center;
+  padding: 20rpx;
+  margin-bottom: 16rpx;
+}
+
+.food-image {
+  width: 100rpx;
+  height: 100rpx;
+  border-radius: 12rpx;
+  background: var(--bg-color);
+}
+
+.food-info {
+  flex: 1;
+  margin-left: 20rpx;
+  display: flex;
+  flex-direction: column;
+}
+
+.food-name {
+  font-size: 30rpx;
+  font-weight: 500;
+  color: var(--text-primary);
+}
+
+.food-calorie {
+  font-size: 24rpx;
+  color: var(--text-light);
+  margin-top: 6rpx;
+}
+
+.food-add {
+  width: 60rpx;
+  height: 60rpx;
+  border-radius: 50%;
+  background: var(--primary-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.add-btn {
+  font-size: 40rpx;
+  color: var(--primary-color);
+  font-weight: 300;
+}
+
+.empty-state {
+  text-align: center;
+  padding: 80rpx 0;
+}
+
+.empty-text {
+  color: var(--text-light);
+}
+
+/* 弹窗样式 */
+.modal-mask {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(0, 0, 0, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 1000;
+}
+
+.modal-content {
+  width: 80%;
+  background: var(--card-bg);
+  border-radius: 24rpx;
+  overflow: hidden;
+}
+
+.modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30rpx;
+  border-bottom: 1rpx solid var(--border-color);
+}
+
+.modal-title {
+  font-size: 32rpx;
+  font-weight: 600;
+}
+
+.modal-close {
+  font-size: 36rpx;
+  color: var(--text-light);
+  padding: 10rpx;
+}
+
+.modal-body {
+  padding: 30rpx;
+}
+
+.food-preview {
+  text-align: center;
+  padding: 20rpx 0 30rpx;
+}
+
+.preview-name {
+  font-size: 36rpx;
+  font-weight: 600;
+  display: block;
+}
+
+.preview-calorie {
+  font-size: 26rpx;
+  color: var(--text-light);
+  margin-top: 8rpx;
+  display: block;
+}
+
+.input-group {
+  margin-bottom: 30rpx;
+}
+
+.input-label {
+  font-size: 26rpx;
+  color: var(--text-secondary);
+  display: block;
+  margin-bottom: 12rpx;
+}
+
+.portion-input {
+  border: 2rpx solid var(--border-color);
+  border-radius: 12rpx;
+  padding: 20rpx;
+  font-size: 32rpx;
+  text-align: center;
+}
+
+.calorie-preview {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20rpx;
+  background: var(--primary-light);
+  border-radius: 12rpx;
+}
+
+.preview-label {
+  font-size: 28rpx;
+  color: var(--text-secondary);
+}
+
+.preview-value {
+  font-size: 36rpx;
+  font-weight: 600;
+  color: var(--primary-color);
+}
+
+.modal-footer {
+  padding: 20rpx 30rpx 30rpx;
+}
+
+.modal-footer .btn-primary {
+  width: 100%;
+}

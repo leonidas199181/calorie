@@ -1,0 +1,109 @@
+<!--pages/avatar/avatar.wxml-->
+<view class="container">
+  <!-- 当前形象展示 -->
+  <view class="current-avatar card">
+    <view class="section-title">我的卡通形象</view>
+    <view class="avatar-preview">
+      <view class="avatar-wrapper" wx:if="{{!avatarUrl}}">
+        <text class="placeholder-emoji">😊</text>
+        <text class="placeholder-text">还没有生成形象</text>
+      </view>
+      <image wx:else class="avatar-image" src="{{avatarUrl}}" mode="aspectFit"></image>
+    </view>
+  </view>
+
+  <!-- 生成选项 -->
+  <view class="generate-options card">
+    <view class="section-title">{{avatarUrl ? '重新生成' : '生成卡通形象'}}</view>
+    <view class="option-list">
+      <view class="option-item" bindtap="chooseFromAlbum">
+        <view class="option-icon">📷</view>
+        <view class="option-info">
+          <text class="option-title">从相册选择</text>
+          <text class="option-desc">{{avatarUrl ? '选择新照片重新生成' : '选择一张照片生成卡通形象'}}</text>
+        </view>
+        <text class="option-arrow">›</text>
+      </view>
+      <view class="option-item" bindtap="takePhoto">
+        <view class="option-icon">🤳</view>
+        <view class="option-info">
+          <text class="option-title">拍摄照片</text>
+          <text class="option-desc">{{avatarUrl ? '拍新照片重新生成' : '拍一张自拍生成卡通形象'}}</text>
+        </view>
+        <text class="option-arrow">›</text>
+      </view>
+    </view>
+    <!-- 清除形象按钮 -->
+    <view wx:if="{{avatarUrl}}" class="clear-avatar-btn" bindtap="clearAvatar">
+      <text>🗑️ 清除当前形象</text>
+    </view>
+  </view>
+
+  <!-- 预设头像选择 -->
+  <view class="preset-avatars card">
+    <view class="section-title">选择预设形象</view>
+    <view class="preset-hint">也可以直接选择一个喜欢的卡通形象</view>
+    
+    <!-- 男性头像 -->
+    <view class="preset-group">
+      <view class="preset-label">👦 男生</view>
+      <view class="preset-list">
+        <view 
+          class="preset-item {{selectedPreset === item.id ? 'selected' : ''}}" 
+          wx:for="{{maleAvatars}}" 
+          wx:key="id"
+          data-id="{{item.id}}"
+          data-url="{{item.url}}"
+          bindtap="selectPreset"
+        >
+          <image class="preset-image" src="{{item.url}}" mode="aspectFill"></image>
+        </view>
+      </view>
+    </view>
+    
+    <!-- 女性头像 -->
+    <view class="preset-group">
+      <view class="preset-label">👧 女生</view>
+      <view class="preset-list">
+        <view 
+          class="preset-item {{selectedPreset === item.id ? 'selected' : ''}}" 
+          wx:for="{{femaleAvatars}}" 
+          wx:key="id"
+          data-id="{{item.id}}"
+          data-url="{{item.url}}"
+          bindtap="selectPreset"
+        >
+          <image class="preset-image" src="{{item.url}}" mode="aspectFill"></image>
+        </view>
+      </view>
+    </view>
+
+    <!-- 确认按钮 -->
+    <view wx:if="{{selectedPreset}}" class="confirm-preset-btn" bindtap="confirmPreset">
+      <text>✓ 使用此形象</text>
+    </view>
+  </view>
+
+  <!-- 表情状态预览 -->
+  <view class="state-preview card">
+    <view class="section-title">表情状态预览</view>
+    <view class="state-list">
+      <view class="state-item" wx:for="{{stateList}}" wx:key="state">
+        <view class="state-emoji-box" style="background: {{item.bg}};">
+          <text class="state-emoji">{{item.emoji}}</text>
+        </view>
+        <text class="state-name">{{item.name}}</text>
+        <text class="state-desc">{{item.desc}}</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 生成中遮罩 -->
+  <view class="loading-mask" wx:if="{{isGenerating}}">
+    <view class="loading-content">
+      <view class="loading-spinner"></view>
+      <text class="loading-text">正在生成卡通形象...</text>
+      <text class="loading-hint">这可能需要几秒钟</text>
+    </view>
+  </view>
+</view>

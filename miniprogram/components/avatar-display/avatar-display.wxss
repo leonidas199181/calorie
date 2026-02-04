@@ -1,0 +1,118 @@
+/* components/avatar-display/avatar-display.wxss */
+
+.avatar-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.avatar-wrapper {
+  position: relative;
+  width: 280rpx;
+  height: 280rpx;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8rpx 30rpx rgba(0, 0, 0, 0.1);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+/* 吃东西动画 */
+.avatar-container.eating .avatar-wrapper {
+  animation: eating-bounce 0.5s ease-in-out;
+}
+
+@keyframes eating-bounce {
+  0%, 100% { transform: scale(1); }
+  25% { transform: scale(1.1); }
+  50% { transform: scale(0.95); }
+  75% { transform: scale(1.05); }
+}
+
+/* 占位形象 */
+.avatar-placeholder {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-emoji {
+  font-size: 120rpx;
+}
+
+/* 自定义形象 */
+.avatar-image {
+  width: 240rpx;
+  height: 240rpx;
+}
+
+/* 吃东西覆盖层 */
+.eating-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: rgba(255, 255, 255, 0.3);
+  animation: eating-fade 0.5s ease-in-out;
+}
+
+@keyframes eating-fade {
+  0% { opacity: 0; }
+  50% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+.eating-emoji {
+  font-size: 80rpx;
+  animation: eating-pop 0.5s ease-in-out;
+}
+
+@keyframes eating-pop {
+  0%, 100% { transform: scale(0); }
+  50% { transform: scale(1.2); }
+}
+
+/* 状态徽章 */
+.status-badge {
+  margin-top: 20rpx;
+  padding: 8rpx 24rpx;
+  border-radius: 30rpx;
+  background: #F0F0F0;
+}
+
+.status-badge.normal {
+  background: linear-gradient(135deg, #E8F8F5, #D5F5E3);
+}
+
+.status-badge.happy {
+  background: linear-gradient(135deg, #FEF9E7, #FCF3CF);
+}
+
+.status-badge.satisfied {
+  background: linear-gradient(135deg, #D4EFDF, #A9DFBF);
+}
+
+.status-badge.overeating {
+  background: linear-gradient(135deg, #FADBD8, #F5B7B1);
+}
+
+.status-badge.stuffed {
+  background: linear-gradient(135deg, #F5B7B1, #EC7063);
+}
+
+.status-text {
+  font-size: 26rpx;
+  color: var(--text-secondary);
+}
+
+.status-badge.stuffed .status-text {
+  color: #922B21;
+}

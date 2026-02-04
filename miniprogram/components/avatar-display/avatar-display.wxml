@@ -1,0 +1,26 @@
+<!--components/avatar-display/avatar-display.wxml-->
+<view class="avatar-container {{animating ? 'eating' : ''}}">
+  <view class="avatar-wrapper" style="background: {{bgGradient}};">
+    <!-- 默认占位形象 -->
+    <view class="avatar-placeholder" wx:if="{{!avatarUrl}}">
+      <text class="placeholder-emoji">{{stateEmoji}}</text>
+    </view>
+    <!-- 自定义形象 -->
+    <image 
+      wx:else
+      class="avatar-image"
+      src="{{avatarUrl}}"
+      mode="aspectFit"
+    ></image>
+    
+    <!-- 吃东西动画覆盖层 -->
+    <view class="eating-overlay" wx:if="{{animating}}">
+      <text class="eating-emoji">🍽️</text>
+    </view>
+  </view>
+  
+  <!-- 状态文字 -->
+  <view class="status-badge {{stateClass}}">
+    <text class="status-text">{{statusText}}</text>
+  </view>
+</view>

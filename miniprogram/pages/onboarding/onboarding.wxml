@@ -1,0 +1,265 @@
+<!--pages/onboarding/onboarding.wxml-->
+<view class="container">
+  <!-- 进度指示器 -->
+  <view class="progress-bar">
+    <view class="progress-step {{step >= 1 ? 'active' : ''}}">1</view>
+    <view class="progress-line {{step >= 2 ? 'active' : ''}}"></view>
+    <view class="progress-step {{step >= 2 ? 'active' : ''}}">2</view>
+    <view class="progress-line {{step >= 3 ? 'active' : ''}}"></view>
+    <view class="progress-step {{step >= 3 ? 'active' : ''}}">3</view>
+    <view class="progress-line {{step >= 4 ? 'active' : ''}}"></view>
+    <view class="progress-step {{step >= 4 ? 'active' : ''}}">4</view>
+    <view class="progress-line {{step >= 5 ? 'active' : ''}}"></view>
+    <view class="progress-step {{step >= 5 ? 'active' : ''}}">5</view>
+  </view>
+
+  <!-- 步骤1: 性别和生日 -->
+  <view class="step-content" wx:if="{{step === 1}}">
+    <view class="step-title">👋 欢迎使用热量小精灵</view>
+    <view class="step-subtitle">先告诉我一些基本信息吧</view>
+    
+    <view class="form-group">
+      <text class="form-label">性别</text>
+      <view class="gender-selector">
+        <view 
+          class="gender-option {{gender === 'male' ? 'selected' : ''}}"
+          bindtap="selectGender"
+          data-gender="male"
+        >
+          <text class="gender-icon">👨</text>
+          <text class="gender-text">男</text>
+        </view>
+        <view 
+          class="gender-option {{gender === 'female' ? 'selected' : ''}}"
+          bindtap="selectGender"
+          data-gender="female"
+        >
+          <text class="gender-icon">👩</text>
+          <text class="gender-text">女</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <text class="form-label">出生日期</text>
+      <picker mode="date" value="{{birthday}}" start="1940-01-01" end="2014-12-31" bindchange="onBirthdayChange">
+        <view class="picker-display">
+          <text class="picker-value">{{birthday || '请选择'}}</text>
+          <text class="picker-arrow">›</text>
+        </view>
+      </picker>
+    </view>
+  </view>
+
+  <!-- 步骤2: 身高体重 -->
+  <view class="step-content" wx:if="{{step === 2}}">
+    <view class="step-title">📏 身体数据</view>
+    <view class="step-subtitle">用于计算你的每日热量目标</view>
+    
+    <view class="form-group">
+      <text class="form-label">身高 (cm)</text>
+      <view class="input-wrapper">
+        <input 
+          class="form-input" 
+          type="digit" 
+          placeholder="请输入身高"
+          value="{{height}}"
+          bindinput="onHeightInput"
+        />
+        <text class="input-unit">cm</text>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <text class="form-label">体重 (kg)</text>
+      <view class="input-wrapper">
+        <input 
+          class="form-input" 
+          type="digit" 
+          placeholder="请输入体重"
+          value="{{weight}}"
+          bindinput="onWeightInput"
+        />
+        <text class="input-unit">kg</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 步骤3: 活动量和目标 -->
+  <view class="step-content" wx:if="{{step === 3}}">
+    <view class="step-title">🎯 活动量和目标</view>
+    <view class="step-subtitle">选择最符合你日常的选项</view>
+    
+    <view class="form-group">
+      <text class="form-label">日常活动量</text>
+      <view class="option-list">
+        <view 
+          class="option-item {{activityLevel === item.value ? 'selected' : ''}}"
+          wx:for="{{activityOptions}}"
+          wx:key="value"
+          bindtap="selectActivity"
+          data-value="{{item.value}}"
+        >
+          <text class="option-title">{{item.title}}</text>
+          <text class="option-desc">{{item.desc}}</text>
+        </view>
+      </view>
+    </view>
+
+    <view class="form-group">
+      <text class="form-label">健身目标</text>
+      <view class="goal-selector">
+        <view 
+          class="goal-option {{goal === 'lose' ? 'selected' : ''}}"
+          bindtap="selectGoal"
+          data-goal="lose"
+        >
+          <text class="goal-icon">🔥</text>
+          <text class="goal-text">减脂</text>
+        </view>
+        <view 
+          class="goal-option {{goal === 'maintain' ? 'selected' : ''}}"
+          bindtap="selectGoal"
+          data-goal="maintain"
+        >
+          <text class="goal-icon">⚖️</text>
+          <text class="goal-text">维持</text>
+        </view>
+        <view 
+          class="goal-option {{goal === 'gain' ? 'selected' : ''}}"
+          bindtap="selectGoal"
+          data-goal="gain"
+        >
+          <text class="goal-icon">💪</text>
+          <text class="goal-text">增肌</text>
+        </view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 结果展示 -->
+  <view class="step-content result-section" wx:if="{{step === 4}}">
+    <view class="step-title">🎉 热量计算完成！</view>
+    <view class="step-subtitle">根据你的信息，推荐的每日热量区间是</view>
+    
+    <view class="result-card">
+      <view class="result-range">
+        <text class="result-min">{{calorieMin}}</text>
+        <text class="result-divider">~</text>
+        <text class="result-max">{{calorieMax}}</text>
+        <text class="result-unit">kcal/天</text>
+      </view>
+      <view class="result-info">
+        <text class="info-item">基础代谢: {{bmr}} kcal</text>
+        <text class="info-item">每日消耗: {{tdee}} kcal</text>
+      </view>
+    </view>
+  </view>
+
+  <!-- 步骤5: 头像选择 -->
+  <view class="step-content avatar-section" wx:if="{{step === 5}}">
+    <view class="step-title">🎨 设置你的卡通形象</view>
+    <view class="step-subtitle">选择或生成一个专属于你的卡通头像</view>
+    
+    <!-- 当前形象预览 -->
+    <view class="avatar-preview-box">
+      <view class="avatar-preview-wrapper" wx:if="{{!selectedAvatarUrl}}">
+        <text class="preview-emoji">😊</text>
+      </view>
+      <image wx:else class="avatar-preview-img" src="{{selectedAvatarUrl}}" mode="aspectFill"></image>
+    </view>
+
+    <!-- AI 生成选项 -->
+    <view class="avatar-option-group">
+      <view class="avatar-option" bindtap="choosePhotoForAvatar">
+        <text class="avatar-option-icon">📷</text>
+        <text class="avatar-option-text">拍照/相册生成</text>
+      </view>
+    </view>
+
+    <!-- 预设头像选择 -->
+    <view class="preset-section">
+      <view class="preset-title">或选择预设形象</view>
+      
+      <view class="preset-row">
+        <text class="preset-label">👦 男生</text>
+        <scroll-view class="preset-scroll" scroll-x="true">
+          <view class="preset-items">
+            <view 
+              class="preset-avatar {{selectedPresetId === item.id ? 'selected' : ''}}" 
+              wx:for="{{maleAvatars}}" 
+              wx:key="id"
+              data-id="{{item.id}}"
+              data-url="{{item.url}}"
+              bindtap="selectPresetAvatar"
+            >
+              <image class="preset-avatar-img" src="{{item.url}}" mode="aspectFill"></image>
+            </view>
+          </view>
+        </scroll-view>
+      </view>
+
+      <view class="preset-row">
+        <text class="preset-label">👧 女生</text>
+        <scroll-view class="preset-scroll" scroll-x="true">
+          <view class="preset-items">
+            <view 
+              class="preset-avatar {{selectedPresetId === item.id ? 'selected' : ''}}" 
+              wx:for="{{femaleAvatars}}" 
+              wx:key="id"
+              data-id="{{item.id}}"
+              data-url="{{item.url}}"
+              bindtap="selectPresetAvatar"
+            >
+              <image class="preset-avatar-img" src="{{item.url}}" mode="aspectFill"></image>
+            </view>
+          </view>
+        </scroll-view>
+      </view>
+    </view>
+  </view>
+
+  <!-- 生成中遮罩 -->
+  <view class="loading-mask" wx:if="{{isGeneratingAvatar}}">
+    <view class="loading-content">
+      <view class="loading-spinner"></view>
+      <text class="loading-text">正在生成卡通形象...</text>
+    </view>
+  </view>
+
+  <!-- 底部按钮 -->
+  <view class="bottom-actions">
+    <button 
+      wx:if="{{step > 1 && step < 5}}" 
+      class="btn-secondary"
+      bindtap="prevStep"
+    >上一步</button>
+    
+    <button 
+      wx:if="{{step < 3}}" 
+      class="btn-primary {{!canNext ? 'disabled' : ''}}"
+      disabled="{{!canNext}}"
+      bindtap="nextStep"
+    >下一步</button>
+    
+    <button 
+      wx:if="{{step === 3}}" 
+      class="btn-primary {{!canNext ? 'disabled' : ''}}"
+      disabled="{{!canNext}}"
+      bindtap="calculateAndShow"
+    >计算热量</button>
+    
+    <button 
+      wx:if="{{step === 4}}" 
+      class="btn-primary"
+      bindtap="goToAvatarStep"
+    >下一步：设置形象</button>
+
+    <button 
+      wx:if="{{step === 5}}" 
+      class="btn-primary"
+      bindtap="finish"
+    >{{selectedAvatarUrl ? '完成设置' : '跳过，稍后设置'}}</button>
+  </view>
+</view>
+

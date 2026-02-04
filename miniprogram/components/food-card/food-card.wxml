@@ -1,0 +1,19 @@
+<!--components/food-card/food-card.wxml-->
+<view class="food-card" bindtap="onTap">
+  <image 
+    class="food-image" 
+    src="{{imageUrl || '/images/foods/default.png'}}"
+    mode="aspectFill"
+  ></image>
+  <view class="food-info">
+    <text class="food-name">{{name}}</text>
+    <text class="food-portion" wx:if="{{portion}}">{{portion}}g</text>
+  </view>
+  <view class="food-calorie">
+    <text class="calorie-value {{showPlus ? 'with-plus' : ''}}">{{showPlus ? '+' : ''}}{{calorie}}</text>
+    <text class="calorie-unit">kcal</text>
+  </view>
+  <view class="action-btn" wx:if="{{showAction}}" catchtap="onAction">
+    <text class="action-icon">{{actionIcon}}</text>
+  </view>
+</view>
