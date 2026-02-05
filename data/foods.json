@@ -6,124 +6,976 @@
       "id": "staple",
       "name": "主食类",
       "foods": [
-        {"id": "rice", "name": "白米饭", "calorie": 116, "protein": 2.6, "fat": 0.3, "carbs": 25.6, "keywords": ["米饭", "大米", "白饭"], "image": "rice_bowl_color.png"},
-        {"id": "mantou", "name": "馒头", "calorie": 223, "protein": 7.0, "fat": 1.1, "carbs": 47.0, "keywords": ["馍馍", "白馒头"], "image": "mantou_color.png"},
-        {"id": "huajuan", "name": "花卷", "calorie": 211, "protein": 6.4, "fat": 2.5, "carbs": 42.0, "keywords": ["卷子"], "image": null},
-        {"id": "baozi", "name": "包子（猪肉）", "calorie": 226, "protein": 7.5, "fat": 9.5, "carbs": 28.0, "keywords": ["肉包", "大包"], "image": null},
-        {"id": "jiaozi", "name": "饺子（猪肉）", "calorie": 240, "protein": 8.5, "fat": 11.0, "carbs": 26.0, "keywords": ["水饺", "煮饺"], "image": "dumplings_color.png"},
-        {"id": "shouzhuabing", "name": "手抓饼", "calorie": 320, "protein": 6.0, "fat": 18.0, "carbs": 35.0, "keywords": ["葱抓饼"], "image": null},
-        {"id": "youtiao", "name": "油条", "calorie": 386, "protein": 6.9, "fat": 17.6, "carbs": 51.0, "keywords": ["油炸鬼"], "image": null},
-        {"id": "xiaolongbao", "name": "小笼包", "calorie": 200, "protein": 8.0, "fat": 8.0, "carbs": 24.0, "keywords": ["灌汤包", "蒸包"], "image": null},
-        {"id": "zongzi", "name": "粽子（肉）", "calorie": 195, "protein": 5.0, "fat": 6.0, "carbs": 30.0, "keywords": ["肉粽"], "image": null},
-        {"id": "chaofan", "name": "炒饭", "calorie": 175, "protein": 4.5, "fat": 6.0, "carbs": 25.0, "keywords": ["蛋炒饭", "扬州炒饭"], "image": "fried_rice_color.png"},
-        {"id": "chaomian", "name": "炒面", "calorie": 165, "protein": 5.0, "fat": 5.5, "carbs": 25.0, "keywords": ["炒挂面"], "image": null},
-        {"id": "lamian", "name": "拉面", "calorie": 110, "protein": 4.0, "fat": 1.0, "carbs": 22.0, "keywords": ["兰州拉面", "牛肉面"], "image": "noodles_color.png"},
-        {"id": "mifen", "name": "米粉", "calorie": 108, "protein": 2.0, "fat": 0.5, "carbs": 24.5, "keywords": ["河粉", "粿条"], "image": null},
-        {"id": "jianbing", "name": "煎饼", "calorie": 250, "protein": 7.0, "fat": 8.0, "carbs": 38.0, "keywords": ["杂粮煎饼"], "image": null}
+        {
+          "id": "rice",
+          "name": "白米饭",
+          "calorie": 116,
+          "protein": 2.6,
+          "fat": 0.3,
+          "carbs": 25.6,
+          "keywords": [
+            "米饭",
+            "大米",
+            "白饭"
+          ],
+          "image": "rice_bowl_color.png"
+        },
+        {
+          "id": "mantou",
+          "name": "馒头",
+          "calorie": 223,
+          "protein": 7.0,
+          "fat": 1.1,
+          "carbs": 47.0,
+          "keywords": [
+            "馍馍",
+            "白馒头"
+          ],
+          "image": "mantou_color.png"
+        },
+        {
+          "id": "huajuan",
+          "name": "花卷",
+          "calorie": 211,
+          "protein": 6.4,
+          "fat": 2.5,
+          "carbs": 42.0,
+          "keywords": [
+            "卷子"
+          ],
+          "image": "huajuan_color.png"
+        },
+        {
+          "id": "baozi",
+          "name": "包子（猪肉）",
+          "calorie": 226,
+          "protein": 7.5,
+          "fat": 9.5,
+          "carbs": 28.0,
+          "keywords": [
+            "肉包",
+            "大包"
+          ],
+          "image": "baozi_color.png"
+        },
+        {
+          "id": "jiaozi",
+          "name": "饺子（猪肉）",
+          "calorie": 240,
+          "protein": 8.5,
+          "fat": 11.0,
+          "carbs": 26.0,
+          "keywords": [
+            "水饺",
+            "煮饺"
+          ],
+          "image": "dumplings_color.png"
+        },
+        {
+          "id": "shouzhuabing",
+          "name": "手抓饼",
+          "calorie": 320,
+          "protein": 6.0,
+          "fat": 18.0,
+          "carbs": 35.0,
+          "keywords": [
+            "葱抓饼"
+          ],
+          "image": "shouzhuabing_color.png"
+        },
+        {
+          "id": "youtiao",
+          "name": "油条",
+          "calorie": 386,
+          "protein": 6.9,
+          "fat": 17.6,
+          "carbs": 51.0,
+          "keywords": [
+            "油炸鬼"
+          ],
+          "image": "youtiao_color.png"
+        },
+        {
+          "id": "xiaolongbao",
+          "name": "小笼包",
+          "calorie": 200,
+          "protein": 8.0,
+          "fat": 8.0,
+          "carbs": 24.0,
+          "keywords": [
+            "灌汤包",
+            "蒸包"
+          ],
+          "image": null
+        },
+        {
+          "id": "zongzi",
+          "name": "粽子（肉）",
+          "calorie": 195,
+          "protein": 5.0,
+          "fat": 6.0,
+          "carbs": 30.0,
+          "keywords": [
+            "肉粽"
+          ],
+          "image": null
+        },
+        {
+          "id": "chaofan",
+          "name": "炒饭",
+          "calorie": 175,
+          "protein": 4.5,
+          "fat": 6.0,
+          "carbs": 25.0,
+          "keywords": [
+            "蛋炒饭",
+            "扬州炒饭"
+          ],
+          "image": "fried_rice_color.png"
+        },
+        {
+          "id": "chaomian",
+          "name": "炒面",
+          "calorie": 165,
+          "protein": 5.0,
+          "fat": 5.5,
+          "carbs": 25.0,
+          "keywords": [
+            "炒挂面"
+          ],
+          "image": null
+        },
+        {
+          "id": "lamian",
+          "name": "拉面",
+          "calorie": 110,
+          "protein": 4.0,
+          "fat": 1.0,
+          "carbs": 22.0,
+          "keywords": [
+            "兰州拉面",
+            "牛肉面"
+          ],
+          "image": "noodles_color.png"
+        },
+        {
+          "id": "mifen",
+          "name": "米粉",
+          "calorie": 108,
+          "protein": 2.0,
+          "fat": 0.5,
+          "carbs": 24.5,
+          "keywords": [
+            "河粉",
+            "粿条"
+          ],
+          "image": null
+        },
+        {
+          "id": "jianbing",
+          "name": "煎饼",
+          "calorie": 250,
+          "protein": 7.0,
+          "fat": 8.0,
+          "carbs": 38.0,
+          "keywords": [
+            "杂粮煎饼"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "meat",
       "name": "肉类",
       "foods": [
-        {"id": "hongshaorou", "name": "红烧肉", "calorie": 350, "protein": 15.0, "fat": 28.0, "carbs": 8.0, "keywords": ["东坡肉", "五花肉"], "image": "braised_pork_color.png"},
-        {"id": "tangculiji", "name": "糖醋里脊", "calorie": 220, "protein": 14.0, "fat": 9.0, "carbs": 20.0, "keywords": ["糖醋肉"], "image": null},
-        {"id": "gongbaojiding", "name": "宫保鸡丁", "calorie": 185, "protein": 16.0, "fat": 10.0, "carbs": 8.0, "keywords": ["宫爆鸡丁"], "image": "kung_pao_color.png"},
-        {"id": "yuxiangrousi", "name": "鱼香肉丝", "calorie": 155, "protein": 12.0, "fat": 8.0, "carbs": 10.0, "keywords": ["鱼香茄子"], "image": null},
-        {"id": "huiguorou", "name": "回锅肉", "calorie": 285, "protein": 13.0, "fat": 22.0, "carbs": 8.0, "keywords": ["蒜苗回锅"], "image": null},
-        {"id": "shuizhuroupian", "name": "水煮肉片", "calorie": 190, "protein": 15.0, "fat": 12.0, "carbs": 5.0, "keywords": ["水煮牛肉"], "image": null},
-        {"id": "laziji", "name": "辣子鸡", "calorie": 220, "protein": 18.0, "fat": 14.0, "carbs": 6.0, "keywords": ["辣子鸡丁"], "image": null},
-        {"id": "hongshaopaigou", "name": "红烧排骨", "calorie": 280, "protein": 18.0, "fat": 20.0, "carbs": 6.0, "keywords": ["糖醋排骨"], "image": null},
-        {"id": "kaoya", "name": "烤鸭", "calorie": 240, "protein": 16.0, "fat": 18.0, "carbs": 2.0, "keywords": ["北京烤鸭"], "image": null},
-        {"id": "baiqieji", "name": "白切鸡", "calorie": 180, "protein": 20.0, "fat": 10.0, "carbs": 0.5, "keywords": ["白斩鸡", "盐焗鸡"], "image": null},
-        {"id": "jiangniurou", "name": "酱牛肉", "calorie": 185, "protein": 26.0, "fat": 8.0, "carbs": 2.0, "keywords": ["卤牛肉"], "image": null},
-        {"id": "kaoyangrou", "name": "烤羊肉串", "calorie": 250, "protein": 18.0, "fat": 18.0, "carbs": 3.0, "keywords": ["羊肉串"], "image": null}
+        {
+          "id": "hongshaorou",
+          "name": "红烧肉",
+          "calorie": 350,
+          "protein": 15.0,
+          "fat": 28.0,
+          "carbs": 8.0,
+          "keywords": [
+            "东坡肉",
+            "五花肉"
+          ],
+          "image": "braised_pork_color.png"
+        },
+        {
+          "id": "tangculiji",
+          "name": "糖醋里脊",
+          "calorie": 220,
+          "protein": 14.0,
+          "fat": 9.0,
+          "carbs": 20.0,
+          "keywords": [
+            "糖醋肉"
+          ],
+          "image": null
+        },
+        {
+          "id": "gongbaojiding",
+          "name": "宫保鸡丁",
+          "calorie": 185,
+          "protein": 16.0,
+          "fat": 10.0,
+          "carbs": 8.0,
+          "keywords": [
+            "宫爆鸡丁"
+          ],
+          "image": "kung_pao_color.png"
+        },
+        {
+          "id": "yuxiangrousi",
+          "name": "鱼香肉丝",
+          "calorie": 155,
+          "protein": 12.0,
+          "fat": 8.0,
+          "carbs": 10.0,
+          "keywords": [
+            "鱼香茄子"
+          ],
+          "image": null
+        },
+        {
+          "id": "huiguorou",
+          "name": "回锅肉",
+          "calorie": 285,
+          "protein": 13.0,
+          "fat": 22.0,
+          "carbs": 8.0,
+          "keywords": [
+            "蒜苗回锅"
+          ],
+          "image": null
+        },
+        {
+          "id": "shuizhuroupian",
+          "name": "水煮肉片",
+          "calorie": 190,
+          "protein": 15.0,
+          "fat": 12.0,
+          "carbs": 5.0,
+          "keywords": [
+            "水煮牛肉"
+          ],
+          "image": null
+        },
+        {
+          "id": "laziji",
+          "name": "辣子鸡",
+          "calorie": 220,
+          "protein": 18.0,
+          "fat": 14.0,
+          "carbs": 6.0,
+          "keywords": [
+            "辣子鸡丁"
+          ],
+          "image": null
+        },
+        {
+          "id": "hongshaopaigou",
+          "name": "红烧排骨",
+          "calorie": 280,
+          "protein": 18.0,
+          "fat": 20.0,
+          "carbs": 6.0,
+          "keywords": [
+            "糖醋排骨"
+          ],
+          "image": null
+        },
+        {
+          "id": "kaoya",
+          "name": "烤鸭",
+          "calorie": 240,
+          "protein": 16.0,
+          "fat": 18.0,
+          "carbs": 2.0,
+          "keywords": [
+            "北京烤鸭"
+          ],
+          "image": null
+        },
+        {
+          "id": "baiqieji",
+          "name": "白切鸡",
+          "calorie": 180,
+          "protein": 20.0,
+          "fat": 10.0,
+          "carbs": 0.5,
+          "keywords": [
+            "白斩鸡",
+            "盐焗鸡"
+          ],
+          "image": null
+        },
+        {
+          "id": "jiangniurou",
+          "name": "酱牛肉",
+          "calorie": 185,
+          "protein": 26.0,
+          "fat": 8.0,
+          "carbs": 2.0,
+          "keywords": [
+            "卤牛肉"
+          ],
+          "image": null
+        },
+        {
+          "id": "kaoyangrou",
+          "name": "烤羊肉串",
+          "calorie": 250,
+          "protein": 18.0,
+          "fat": 18.0,
+          "carbs": 3.0,
+          "keywords": [
+            "羊肉串"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "seafood",
       "name": "海鲜/水产",
       "foods": [
-        {"id": "qingzhengyu", "name": "清蒸鱼", "calorie": 110, "protein": 18.0, "fat": 3.5, "carbs": 1.0, "keywords": ["蒸鱼", "清蒸鲈鱼"], "image": "steamed_fish_color.png"},
-        {"id": "hongshaoyu", "name": "红烧鱼", "calorie": 135, "protein": 16.0, "fat": 5.0, "carbs": 6.0, "keywords": ["红烧鲤鱼"], "image": null},
-        {"id": "shuizhuyu", "name": "水煮鱼", "calorie": 145, "protein": 15.0, "fat": 8.0, "carbs": 3.0, "keywords": ["水煮鱼片"], "image": null},
-        {"id": "youmendaxia", "name": "油焖大虾", "calorie": 120, "protein": 18.0, "fat": 4.0, "carbs": 3.0, "keywords": ["油焖虾"], "image": null},
-        {"id": "suanrongxia", "name": "蒜蓉虾", "calorie": 95, "protein": 17.0, "fat": 2.0, "carbs": 2.0, "keywords": ["白灼虾"], "image": null},
-        {"id": "malaxiaolongxia", "name": "麻辣小龙虾", "calorie": 90, "protein": 15.0, "fat": 2.0, "carbs": 3.0, "keywords": ["小龙虾"], "image": null}
+        {
+          "id": "qingzhengyu",
+          "name": "清蒸鱼",
+          "calorie": 110,
+          "protein": 18.0,
+          "fat": 3.5,
+          "carbs": 1.0,
+          "keywords": [
+            "蒸鱼",
+            "清蒸鲈鱼"
+          ],
+          "image": "steamed_fish_color.png"
+        },
+        {
+          "id": "hongshaoyu",
+          "name": "红烧鱼",
+          "calorie": 135,
+          "protein": 16.0,
+          "fat": 5.0,
+          "carbs": 6.0,
+          "keywords": [
+            "红烧鲤鱼"
+          ],
+          "image": null
+        },
+        {
+          "id": "shuizhuyu",
+          "name": "水煮鱼",
+          "calorie": 145,
+          "protein": 15.0,
+          "fat": 8.0,
+          "carbs": 3.0,
+          "keywords": [
+            "水煮鱼片"
+          ],
+          "image": null
+        },
+        {
+          "id": "youmendaxia",
+          "name": "油焖大虾",
+          "calorie": 120,
+          "protein": 18.0,
+          "fat": 4.0,
+          "carbs": 3.0,
+          "keywords": [
+            "油焖虾"
+          ],
+          "image": null
+        },
+        {
+          "id": "suanrongxia",
+          "name": "蒜蓉虾",
+          "calorie": 95,
+          "protein": 17.0,
+          "fat": 2.0,
+          "carbs": 2.0,
+          "keywords": [
+            "白灼虾"
+          ],
+          "image": null
+        },
+        {
+          "id": "malaxiaolongxia",
+          "name": "麻辣小龙虾",
+          "calorie": 90,
+          "protein": 15.0,
+          "fat": 2.0,
+          "carbs": 3.0,
+          "keywords": [
+            "小龙虾"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "vegetable",
       "name": "蔬菜类",
       "foods": [
-        {"id": "qingchaoshishu", "name": "清炒时蔬", "calorie": 45, "protein": 2.0, "fat": 3.0, "carbs": 3.0, "keywords": ["炒青菜", "炒油麦菜"], "image": null},
-        {"id": "suanrongxilanhua", "name": "蒜蓉西兰花", "calorie": 55, "protein": 4.0, "fat": 2.5, "carbs": 5.0, "keywords": ["炒西兰花"], "image": null},
-        {"id": "fanqiechaojidan", "name": "番茄炒蛋", "calorie": 85, "protein": 6.0, "fat": 5.0, "carbs": 5.0, "keywords": ["西红柿炒鸡蛋"], "image": "tomato_eggs_color.png"},
-        {"id": "culiubaicai", "name": "醋溜白菜", "calorie": 35, "protein": 1.5, "fat": 2.0, "carbs": 3.0, "keywords": ["醋白菜"], "image": null},
-        {"id": "disanxian", "name": "地三鲜", "calorie": 115, "protein": 3.0, "fat": 8.0, "carbs": 9.0, "keywords": ["茄子土豆青椒"], "image": null},
-        {"id": "ganbianshijidou", "name": "干煸四季豆", "calorie": 95, "protein": 4.0, "fat": 6.0, "carbs": 7.0, "keywords": ["干煸豆角"], "image": null},
-        {"id": "mapodoufu", "name": "麻婆豆腐", "calorie": 135, "protein": 8.0, "fat": 9.0, "carbs": 5.0, "keywords": ["麻辣豆腐"], "image": "mapo_tofu_color.png"},
-        {"id": "hongshaoqiezi", "name": "红烧茄子", "calorie": 75, "protein": 1.5, "fat": 5.0, "carbs": 7.0, "keywords": ["烧茄子"], "image": null},
-        {"id": "liangbanhuanggua", "name": "凉拌黄瓜", "calorie": 20, "protein": 0.8, "fat": 0.5, "carbs": 3.0, "keywords": ["拍黄瓜"], "image": null},
-        {"id": "suanlatudousi", "name": "酸辣土豆丝", "calorie": 75, "protein": 2.0, "fat": 3.0, "carbs": 10.0, "keywords": ["炒土豆丝"], "image": null},
-        {"id": "jiucaichaojidan", "name": "韭菜炒蛋", "calorie": 110, "protein": 8.0, "fat": 7.0, "carbs": 3.0, "keywords": ["韭黄炒蛋"], "image": null}
+        {
+          "id": "qingchaoshishu",
+          "name": "清炒时蔬",
+          "calorie": 45,
+          "protein": 2.0,
+          "fat": 3.0,
+          "carbs": 3.0,
+          "keywords": [
+            "炒青菜",
+            "炒油麦菜"
+          ],
+          "image": null
+        },
+        {
+          "id": "suanrongxilanhua",
+          "name": "蒜蓉西兰花",
+          "calorie": 55,
+          "protein": 4.0,
+          "fat": 2.5,
+          "carbs": 5.0,
+          "keywords": [
+            "炒西兰花"
+          ],
+          "image": null
+        },
+        {
+          "id": "fanqiechaojidan",
+          "name": "番茄炒蛋",
+          "calorie": 85,
+          "protein": 6.0,
+          "fat": 5.0,
+          "carbs": 5.0,
+          "keywords": [
+            "西红柿炒鸡蛋"
+          ],
+          "image": "tomato_eggs_color.png"
+        },
+        {
+          "id": "culiubaicai",
+          "name": "醋溜白菜",
+          "calorie": 35,
+          "protein": 1.5,
+          "fat": 2.0,
+          "carbs": 3.0,
+          "keywords": [
+            "醋白菜"
+          ],
+          "image": null
+        },
+        {
+          "id": "disanxian",
+          "name": "地三鲜",
+          "calorie": 115,
+          "protein": 3.0,
+          "fat": 8.0,
+          "carbs": 9.0,
+          "keywords": [
+            "茄子土豆青椒"
+          ],
+          "image": null
+        },
+        {
+          "id": "ganbianshijidou",
+          "name": "干煸四季豆",
+          "calorie": 95,
+          "protein": 4.0,
+          "fat": 6.0,
+          "carbs": 7.0,
+          "keywords": [
+            "干煸豆角"
+          ],
+          "image": null
+        },
+        {
+          "id": "mapodoufu",
+          "name": "麻婆豆腐",
+          "calorie": 135,
+          "protein": 8.0,
+          "fat": 9.0,
+          "carbs": 5.0,
+          "keywords": [
+            "麻辣豆腐"
+          ],
+          "image": "mapo_tofu_color.png"
+        },
+        {
+          "id": "hongshaoqiezi",
+          "name": "红烧茄子",
+          "calorie": 75,
+          "protein": 1.5,
+          "fat": 5.0,
+          "carbs": 7.0,
+          "keywords": [
+            "烧茄子"
+          ],
+          "image": null
+        },
+        {
+          "id": "liangbanhuanggua",
+          "name": "凉拌黄瓜",
+          "calorie": 20,
+          "protein": 0.8,
+          "fat": 0.5,
+          "carbs": 3.0,
+          "keywords": [
+            "拍黄瓜"
+          ],
+          "image": null
+        },
+        {
+          "id": "suanlatudousi",
+          "name": "酸辣土豆丝",
+          "calorie": 75,
+          "protein": 2.0,
+          "fat": 3.0,
+          "carbs": 10.0,
+          "keywords": [
+            "炒土豆丝"
+          ],
+          "image": null
+        },
+        {
+          "id": "jiucaichaojidan",
+          "name": "韭菜炒蛋",
+          "calorie": 110,
+          "protein": 8.0,
+          "fat": 7.0,
+          "carbs": 3.0,
+          "keywords": [
+            "韭黄炒蛋"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "soup",
       "name": "汤/粥类",
       "foods": [
-        {"id": "baizhou", "name": "白粥", "calorie": 46, "protein": 1.0, "fat": 0.2, "carbs": 10.0, "keywords": ["稀饭", "大米粥"], "image": null},
-        {"id": "pidanshourohuzhou", "name": "皮蛋瘦肉粥", "calorie": 65, "protein": 4.5, "fat": 1.5, "carbs": 9.0, "keywords": ["瘦肉粥"], "image": null},
-        {"id": "jidantang", "name": "鸡蛋汤", "calorie": 35, "protein": 3.0, "fat": 2.0, "carbs": 1.5, "keywords": ["蛋花汤"], "image": null},
-        {"id": "zicaidantang", "name": "紫菜蛋汤", "calorie": 30, "protein": 2.5, "fat": 1.5, "carbs": 2.0, "keywords": ["紫菜汤"], "image": null},
-        {"id": "fanqiedantang", "name": "番茄蛋汤", "calorie": 40, "protein": 2.5, "fat": 2.0, "carbs": 3.0, "keywords": ["西红柿蛋汤"], "image": null},
-        {"id": "yumipaigu", "name": "玉米排骨汤", "calorie": 55, "protein": 4.0, "fat": 2.5, "carbs": 5.0, "keywords": ["排骨汤"], "image": null},
-        {"id": "doujiang", "name": "豆浆", "calorie": 35, "protein": 3.0, "fat": 1.5, "carbs": 2.5, "keywords": ["原味豆浆"], "image": null},
-        {"id": "xiaomizhou", "name": "小米粥", "calorie": 45, "protein": 1.5, "fat": 0.5, "carbs": 9.5, "keywords": ["小米"], "image": null}
+        {
+          "id": "baizhou",
+          "name": "白粥",
+          "calorie": 46,
+          "protein": 1.0,
+          "fat": 0.2,
+          "carbs": 10.0,
+          "keywords": [
+            "稀饭",
+            "大米粥"
+          ],
+          "image": null
+        },
+        {
+          "id": "pidanshourohuzhou",
+          "name": "皮蛋瘦肉粥",
+          "calorie": 65,
+          "protein": 4.5,
+          "fat": 1.5,
+          "carbs": 9.0,
+          "keywords": [
+            "瘦肉粥"
+          ],
+          "image": null
+        },
+        {
+          "id": "jidantang",
+          "name": "鸡蛋汤",
+          "calorie": 35,
+          "protein": 3.0,
+          "fat": 2.0,
+          "carbs": 1.5,
+          "keywords": [
+            "蛋花汤"
+          ],
+          "image": null
+        },
+        {
+          "id": "zicaidantang",
+          "name": "紫菜蛋汤",
+          "calorie": 30,
+          "protein": 2.5,
+          "fat": 1.5,
+          "carbs": 2.0,
+          "keywords": [
+            "紫菜汤"
+          ],
+          "image": null
+        },
+        {
+          "id": "fanqiedantang",
+          "name": "番茄蛋汤",
+          "calorie": 40,
+          "protein": 2.5,
+          "fat": 2.0,
+          "carbs": 3.0,
+          "keywords": [
+            "西红柿蛋汤"
+          ],
+          "image": null
+        },
+        {
+          "id": "yumipaigu",
+          "name": "玉米排骨汤",
+          "calorie": 55,
+          "protein": 4.0,
+          "fat": 2.5,
+          "carbs": 5.0,
+          "keywords": [
+            "排骨汤"
+          ],
+          "image": null
+        },
+        {
+          "id": "doujiang",
+          "name": "豆浆",
+          "calorie": 35,
+          "protein": 3.0,
+          "fat": 1.5,
+          "carbs": 2.5,
+          "keywords": [
+            "原味豆浆"
+          ],
+          "image": null
+        },
+        {
+          "id": "xiaomizhou",
+          "name": "小米粥",
+          "calorie": 45,
+          "protein": 1.5,
+          "fat": 0.5,
+          "carbs": 9.5,
+          "keywords": [
+            "小米"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "snack",
       "name": "小吃/零食",
       "foods": [
-        {"id": "chunjuan", "name": "春卷", "calorie": 260, "protein": 5.0, "fat": 14.0, "carbs": 28.0, "keywords": ["炸春卷"], "image": null},
-        {"id": "guotie", "name": "锅贴", "calorie": 235, "protein": 7.0, "fat": 11.0, "carbs": 27.0, "keywords": ["煎饺"], "image": null},
-        {"id": "shaomai", "name": "烧麦", "calorie": 180, "protein": 6.0, "fat": 6.0, "carbs": 26.0, "keywords": ["烧卖"], "image": null},
-        {"id": "danta", "name": "蛋挞", "calorie": 280, "protein": 5.0, "fat": 15.0, "carbs": 32.0, "keywords": ["葡式蛋挞"], "image": null},
-        {"id": "lvdougao", "name": "绿豆糕", "calorie": 350, "protein": 6.0, "fat": 10.0, "carbs": 60.0, "keywords": ["豆沙糕"], "image": null},
-        {"id": "chayedan", "name": "茶叶蛋", "calorie": 145, "protein": 12.0, "fat": 9.0, "carbs": 2.0, "keywords": ["卤蛋"], "image": null},
-        {"id": "doufunao", "name": "豆腐脑", "calorie": 50, "protein": 4.0, "fat": 2.0, "carbs": 4.0, "keywords": ["豆花"], "image": null}
+        {
+          "id": "chunjuan",
+          "name": "春卷",
+          "calorie": 260,
+          "protein": 5.0,
+          "fat": 14.0,
+          "carbs": 28.0,
+          "keywords": [
+            "炸春卷"
+          ],
+          "image": null
+        },
+        {
+          "id": "guotie",
+          "name": "锅贴",
+          "calorie": 235,
+          "protein": 7.0,
+          "fat": 11.0,
+          "carbs": 27.0,
+          "keywords": [
+            "煎饺"
+          ],
+          "image": null
+        },
+        {
+          "id": "shaomai",
+          "name": "烧麦",
+          "calorie": 180,
+          "protein": 6.0,
+          "fat": 6.0,
+          "carbs": 26.0,
+          "keywords": [
+            "烧卖"
+          ],
+          "image": null
+        },
+        {
+          "id": "danta",
+          "name": "蛋挞",
+          "calorie": 280,
+          "protein": 5.0,
+          "fat": 15.0,
+          "carbs": 32.0,
+          "keywords": [
+            "葡式蛋挞"
+          ],
+          "image": null
+        },
+        {
+          "id": "lvdougao",
+          "name": "绿豆糕",
+          "calorie": 350,
+          "protein": 6.0,
+          "fat": 10.0,
+          "carbs": 60.0,
+          "keywords": [
+            "豆沙糕"
+          ],
+          "image": null
+        },
+        {
+          "id": "chayedan",
+          "name": "茶叶蛋",
+          "calorie": 145,
+          "protein": 12.0,
+          "fat": 9.0,
+          "carbs": 2.0,
+          "keywords": [
+            "卤蛋"
+          ],
+          "image": null
+        },
+        {
+          "id": "doufunao",
+          "name": "豆腐脑",
+          "calorie": 50,
+          "protein": 4.0,
+          "fat": 2.0,
+          "carbs": 4.0,
+          "keywords": [
+            "豆花"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "drink",
       "name": "饮品类",
       "foods": [
-        {"id": "naicha", "name": "奶茶", "calorie": 65, "protein": 1.0, "fat": 2.5, "carbs": 10.0, "keywords": ["珍珠奶茶"], "image": null},
-        {"id": "meishikafei", "name": "咖啡（无糖）", "calorie": 2, "protein": 0.1, "fat": 0.0, "carbs": 0.4, "keywords": ["美式咖啡"], "image": null},
-        {"id": "natie", "name": "咖啡（拿铁）", "calorie": 55, "protein": 2.5, "fat": 2.0, "carbs": 6.0, "keywords": ["拿铁"], "image": null},
-        {"id": "kele", "name": "可乐", "calorie": 42, "protein": 0.0, "fat": 0.0, "carbs": 10.5, "keywords": ["雪碧", "汽水"], "image": null},
-        {"id": "chengzhi", "name": "橙汁", "calorie": 45, "protein": 0.5, "fat": 0.1, "carbs": 10.5, "keywords": ["鲜榨橙汁"], "image": null},
-        {"id": "lvcha", "name": "绿茶", "calorie": 1, "protein": 0.0, "fat": 0.0, "carbs": 0.2, "keywords": ["茶"], "image": null},
-        {"id": "niunai", "name": "牛奶", "calorie": 65, "protein": 3.2, "fat": 3.5, "carbs": 5.0, "keywords": ["纯牛奶"], "image": null},
-        {"id": "suannai", "name": "酸奶", "calorie": 72, "protein": 3.0, "fat": 3.0, "carbs": 8.0, "keywords": ["原味酸奶"], "image": null}
+        {
+          "id": "naicha",
+          "name": "奶茶",
+          "calorie": 65,
+          "protein": 1.0,
+          "fat": 2.5,
+          "carbs": 10.0,
+          "keywords": [
+            "珍珠奶茶"
+          ],
+          "image": null
+        },
+        {
+          "id": "meishikafei",
+          "name": "咖啡（无糖）",
+          "calorie": 2,
+          "protein": 0.1,
+          "fat": 0.0,
+          "carbs": 0.4,
+          "keywords": [
+            "美式咖啡"
+          ],
+          "image": null
+        },
+        {
+          "id": "natie",
+          "name": "咖啡（拿铁）",
+          "calorie": 55,
+          "protein": 2.5,
+          "fat": 2.0,
+          "carbs": 6.0,
+          "keywords": [
+            "拿铁"
+          ],
+          "image": null
+        },
+        {
+          "id": "kele",
+          "name": "可乐",
+          "calorie": 42,
+          "protein": 0.0,
+          "fat": 0.0,
+          "carbs": 10.5,
+          "keywords": [
+            "雪碧",
+            "汽水"
+          ],
+          "image": null
+        },
+        {
+          "id": "chengzhi",
+          "name": "橙汁",
+          "calorie": 45,
+          "protein": 0.5,
+          "fat": 0.1,
+          "carbs": 10.5,
+          "keywords": [
+            "鲜榨橙汁"
+          ],
+          "image": null
+        },
+        {
+          "id": "lvcha",
+          "name": "绿茶",
+          "calorie": 1,
+          "protein": 0.0,
+          "fat": 0.0,
+          "carbs": 0.2,
+          "keywords": [
+            "茶"
+          ],
+          "image": null
+        },
+        {
+          "id": "niunai",
+          "name": "牛奶",
+          "calorie": 65,
+          "protein": 3.2,
+          "fat": 3.5,
+          "carbs": 5.0,
+          "keywords": [
+            "纯牛奶"
+          ],
+          "image": null
+        },
+        {
+          "id": "suannai",
+          "name": "酸奶",
+          "calorie": 72,
+          "protein": 3.0,
+          "fat": 3.0,
+          "carbs": 8.0,
+          "keywords": [
+            "原味酸奶"
+          ],
+          "image": null
+        }
       ]
     },
     {
       "id": "fruit",
       "name": "水果类",
       "foods": [
-        {"id": "pingguo", "name": "苹果", "calorie": 52, "protein": 0.3, "fat": 0.2, "carbs": 13.5, "keywords": ["红苹果"], "image": null},
-        {"id": "xiangjiao", "name": "香蕉", "calorie": 89, "protein": 1.0, "fat": 0.3, "carbs": 22.5, "keywords": ["香蕉"], "image": null},
-        {"id": "chengzi", "name": "橙子", "calorie": 47, "protein": 1.0, "fat": 0.1, "carbs": 11.5, "keywords": ["橘子", "桔子"], "image": null},
-        {"id": "putao", "name": "葡萄", "calorie": 67, "protein": 0.6, "fat": 0.4, "carbs": 17.0, "keywords": ["提子"], "image": null},
-        {"id": "xigua", "name": "西瓜", "calorie": 30, "protein": 0.6, "fat": 0.1, "carbs": 7.5, "keywords": ["西瓜"], "image": null},
-        {"id": "caomei", "name": "草莓", "calorie": 32, "protein": 0.7, "fat": 0.3, "carbs": 7.5, "keywords": ["草莓"], "image": null},
-        {"id": "mangguo", "name": "芒果", "calorie": 60, "protein": 0.8, "fat": 0.4, "carbs": 15.0, "keywords": ["芒果"], "image": null},
-        {"id": "taozi", "name": "桃子", "calorie": 42, "protein": 0.9, "fat": 0.2, "carbs": 10.0, "keywords": ["水蜜桃"], "image": null},
-        {"id": "li", "name": "梨", "calorie": 50, "protein": 0.4, "fat": 0.1, "carbs": 13.0, "keywords": ["雪梨"], "image": null},
-        {"id": "lizhi", "name": "荔枝", "calorie": 70, "protein": 0.8, "fat": 0.2, "carbs": 17.0, "keywords": ["荔枝"], "image": null}
+        {
+          "id": "pingguo",
+          "name": "苹果",
+          "calorie": 52,
+          "protein": 0.3,
+          "fat": 0.2,
+          "carbs": 13.5,
+          "keywords": [
+            "红苹果"
+          ],
+          "image": null
+        },
+        {
+          "id": "xiangjiao",
+          "name": "香蕉",
+          "calorie": 89,
+          "protein": 1.0,
+          "fat": 0.3,
+          "carbs": 22.5,
+          "keywords": [
+            "香蕉"
+          ],
+          "image": null
+        },
+        {
+          "id": "chengzi",
+          "name": "橙子",
+          "calorie": 47,
+          "protein": 1.0,
+          "fat": 0.1,
+          "carbs": 11.5,
+          "keywords": [
+            "橘子",
+            "桔子"
+          ],
+          "image": null
+        },
+        {
+          "id": "putao",
+          "name": "葡萄",
+          "calorie": 67,
+          "protein": 0.6,
+          "fat": 0.4,
+          "carbs": 17.0,
+          "keywords": [
+            "提子"
+          ],
+          "image": null
+        },
+        {
+          "id": "xigua",
+          "name": "西瓜",
+          "calorie": 30,
+          "protein": 0.6,
+          "fat": 0.1,
+          "carbs": 7.5,
+          "keywords": [
+            "西瓜"
+          ],
+          "image": null
+        },
+        {
+          "id": "caomei",
+          "name": "草莓",
+          "calorie": 32,
+          "protein": 0.7,
+          "fat": 0.3,
+          "carbs": 7.5,
+          "keywords": [
+            "草莓"
+          ],
+          "image": null
+        },
+        {
+          "id": "mangguo",
+          "name": "芒果",
+          "calorie": 60,
+          "protein": 0.8,
+          "fat": 0.4,
+          "carbs": 15.0,
+          "keywords": [
+            "芒果"
+          ],
+          "image": null
+        },
+        {
+          "id": "taozi",
+          "name": "桃子",
+          "calorie": 42,
+          "protein": 0.9,
+          "fat": 0.2,
+          "carbs": 10.0,
+          "keywords": [
+            "水蜜桃"
+          ],
+          "image": null
+        },
+        {
+          "id": "li",
+          "name": "梨",
+          "calorie": 50,
+          "protein": 0.4,
+          "fat": 0.1,
+          "carbs": 13.0,
+          "keywords": [
+            "雪梨"
+          ],
+          "image": null
+        },
+        {
+          "id": "lizhi",
+          "name": "荔枝",
+          "calorie": 70,
+          "protein": 0.8,
+          "fat": 0.2,
+          "carbs": 17.0,
+          "keywords": [
+            "荔枝"
+          ],
+          "image": null
+        }
       ]
     }
   ]

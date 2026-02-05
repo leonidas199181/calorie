@@ -59,27 +59,27 @@ module.exports = {
                 { id: "baizhou", name: "白粥", calorie: 46, protein: 1.0, fat: 0.2, carbs: 10.0, keywords: ["稀饭", "大米粥"], image: "baizhou_color.jpg" },
                 { id: "pidanshourohuzhou", name: "皮蛋瘦肉粥", calorie: 65, protein: 4.5, fat: 1.5, carbs: 9.0, keywords: ["瘦肉粥"], image: "pidanzhou_color.jpg" },
                 { id: "jidantang", name: "鸡蛋汤", calorie: 35, protein: 3.0, fat: 2.0, carbs: 1.5, keywords: ["蛋花汤"], image: "jidantang_color.jpg" },
-                { id: "fanqiedantang", name: "番茄蛋汤", calorie: 40, protein: 2.5, fat: 2.0, carbs: 3.0, keywords: ["西红柿蛋汤"], image: null }
+                { id: "fanqiedantang", name: "番茄蛋汤", calorie: 40, protein: 2.5, fat: 2.0, carbs: 3.0, keywords: ["西红柿蛋汤"], image: "fanqiedantang.jpg" }
             ]
         },
         {
             id: "drink",
             name: "饮品类",
             foods: [
-                { id: "naicha", name: "奶茶", calorie: 65, protein: 1.0, fat: 2.5, carbs: 10.0, keywords: ["珍珠奶茶"], image: null },
-                { id: "kele", name: "可乐", calorie: 42, protein: 0.0, fat: 0.0, carbs: 10.5, keywords: ["雪碧", "汽水"], image: null },
-                { id: "niunai", name: "牛奶", calorie: 65, protein: 3.2, fat: 3.5, carbs: 5.0, keywords: ["纯牛奶"], image: null },
-                { id: "doujiang", name: "豆浆", calorie: 35, protein: 3.0, fat: 1.5, carbs: 2.5, keywords: ["原味豆浆"], image: null }
+                { id: "naicha", name: "奶茶", calorie: 65, protein: 1.0, fat: 2.5, carbs: 10.0, keywords: ["珍珠奶茶"], image: "naicha.jpg" },
+                { id: "kele", name: "可乐", calorie: 42, protein: 0.0, fat: 0.0, carbs: 10.5, keywords: ["雪碧", "汽水"], image: "kele.jpg" },
+                { id: "niunai", name: "牛奶", calorie: 65, protein: 3.2, fat: 3.5, carbs: 5.0, keywords: ["纯牛奶"], image: "niunai.jpg" },
+                { id: "doujiang", name: "豆浆", calorie: 35, protein: 3.0, fat: 1.5, carbs: 2.5, keywords: ["原味豆浆"], image: "doujiang.jpg" }
             ]
         },
         {
             id: "fruit",
             name: "水果类",
             foods: [
-                { id: "pingguo", name: "苹果", calorie: 52, protein: 0.3, fat: 0.2, carbs: 13.5, keywords: ["红苹果"], image: null },
-                { id: "xiangjiao", name: "香蕉", calorie: 89, protein: 1.0, fat: 0.3, carbs: 22.5, keywords: ["香蕉"], image: null },
-                { id: "xigua", name: "西瓜", calorie: 30, protein: 0.6, fat: 0.1, carbs: 7.5, keywords: ["西瓜"], image: null },
-                { id: "chengzi", name: "橙子", calorie: 47, protein: 1.0, fat: 0.1, carbs: 11.5, keywords: ["橘子", "桔子"], image: null }
+                { id: "pingguo", name: "苹果", calorie: 52, protein: 0.3, fat: 0.2, carbs: 13.5, keywords: ["红苹果"], image: "pingguo.jpg" },
+                { id: "xiangjiao", name: "香蕉", calorie: 89, protein: 1.0, fat: 0.3, carbs: 22.5, keywords: ["香蕉"], image: "xiangjiao.jpg" },
+                { id: "xigua", name: "西瓜", calorie: 30, protein: 0.6, fat: 0.1, carbs: 7.5, keywords: ["西瓜"], image: "xigua.jpg" },
+                { id: "chengzi", name: "橙子", calorie: 47, protein: 1.0, fat: 0.1, carbs: 11.5, keywords: ["橘子", "桔子"], image: "chengzi.jpg" }
             ]
         }
     ]
